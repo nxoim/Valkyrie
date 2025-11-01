@@ -32,6 +32,7 @@ class SvgWithGradientToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/LinearGradient.kt",
             pathToLazyProperty = "imagevector/kt/lazy/LinearGradient.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/LinearGradient.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(SVG)
         assertThat(output).isEqualTo(expected)
@@ -50,6 +51,7 @@ class SvgWithGradientToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/RadialGradient.kt",
             pathToLazyProperty = "imagevector/kt/lazy/RadialGradient.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/RadialGradient.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(SVG)
         assertThat(output).isEqualTo(expected)
@@ -68,6 +70,7 @@ class SvgWithGradientToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/LinearGradientWithStroke.kt",
             pathToLazyProperty = "imagevector/kt/lazy/LinearGradientWithStroke.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/LinearGradientWithStroke.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(SVG)
         assertThat(output).isEqualTo(expected)
@@ -86,6 +89,7 @@ class SvgWithGradientToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/ClipPathGradient.kt",
             pathToLazyProperty = "imagevector/kt/lazy/ClipPathGradient.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/ClipPathGradient.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(SVG)
         assertThat(output).isEqualTo(expected)

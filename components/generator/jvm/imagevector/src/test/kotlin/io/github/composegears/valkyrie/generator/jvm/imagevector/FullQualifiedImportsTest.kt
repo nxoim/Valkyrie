@@ -37,6 +37,7 @@ class FullQualifiedImportsTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/FullQualified.brush.kt",
             pathToLazyProperty = "imagevector/kt/lazy/FullQualified.brush.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/FullQualified.brush.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -60,6 +61,7 @@ class FullQualifiedImportsTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/FullQualified.color.kt",
             pathToLazyProperty = "imagevector/kt/lazy/FullQualified.color.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/FullQualified.color.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -83,6 +85,7 @@ class FullQualifiedImportsTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/FullQualified.offset.kt",
             pathToLazyProperty = "imagevector/kt/lazy/FullQualified.offset.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/FullQualified.offset.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)

@@ -36,6 +36,7 @@ class TrailingCommaTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/FillColorStroke.trailing.kt",
             pathToLazyProperty = "imagevector/kt/lazy/FillColorStroke.trailing.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/FillColorStroke.trailing.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -58,6 +59,7 @@ class TrailingCommaTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/AllGroupParams.trailing.kt",
             pathToLazyProperty = "imagevector/kt/lazy/AllGroupParams.trailing.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/AllGroupParams.trailing.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)

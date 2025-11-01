@@ -2,8 +2,10 @@ package io.github.composegears.valkyrie.generator.jvm.imagevector
 
 import io.github.composegears.valkyrie.generator.jvm.imagevector.OutputFormat.BackingProperty
 import io.github.composegears.valkyrie.generator.jvm.imagevector.OutputFormat.LazyProperty
+import io.github.composegears.valkyrie.generator.jvm.imagevector.OutputFormat.SingletonValueHolderObject
 import io.github.composegears.valkyrie.generator.jvm.imagevector.spec.BackingPropertySpec
 import io.github.composegears.valkyrie.generator.jvm.imagevector.spec.LazyPropertySpec
+import io.github.composegears.valkyrie.generator.jvm.imagevector.spec.SingletonValueHolderObjectSpec
 import io.github.composegears.valkyrie.ir.IrImageVector
 
 internal data class ImageVectorSpecConfig(
@@ -32,6 +34,9 @@ internal class ImageVectorFileSpec(private val config: ImageVectorSpecConfig) {
             }
             LazyProperty -> {
                 LazyPropertySpec(config).createAsLazyProperty(vector)
+            }
+            SingletonValueHolderObject -> {
+                SingletonValueHolderObjectSpec(config).createAsSingletonHolder(vector)
             }
         }
     }

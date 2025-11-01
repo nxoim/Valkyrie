@@ -35,6 +35,7 @@ class CustomPackageTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/FlatPackage.kt",
             pathToLazyProperty = "imagevector/kt/lazy/FlatPackage.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/FlatPackage.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -57,6 +58,7 @@ class CustomPackageTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/FlatPackage.pack.kt",
             pathToLazyProperty = "imagevector/kt/lazy/FlatPackage.pack.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/FlatPackage.pack.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -80,6 +82,7 @@ class CustomPackageTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/FlatPackage.pack.nested.kt",
             pathToLazyProperty = "imagevector/kt/lazy/FlatPackage.pack.nested.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/FlatPackage.pack.nested.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -105,6 +108,7 @@ class CustomPackageTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.pack.package.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.pack.package.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.pack.package.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)

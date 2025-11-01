@@ -35,6 +35,7 @@ class ImageVectorWithIndentTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.indent1.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.indent1.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.indent1.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -56,6 +57,7 @@ class ImageVectorWithIndentTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.indent2.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.indent2.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.indent2.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -77,6 +79,7 @@ class ImageVectorWithIndentTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.indent3.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.indent3.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.indent3.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -98,6 +101,7 @@ class ImageVectorWithIndentTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.indent6.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.indent6.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.indent6.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)

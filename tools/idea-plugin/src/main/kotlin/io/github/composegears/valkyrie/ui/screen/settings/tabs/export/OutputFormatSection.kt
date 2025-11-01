@@ -3,9 +3,11 @@ package io.github.composegears.valkyrie.ui.screen.settings.tabs.export
 import androidx.compose.desktop.ui.tooling.preview.Preview
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -18,6 +20,7 @@ import io.github.composegears.valkyrie.compose.core.layout.VerticalSpacer
 import io.github.composegears.valkyrie.generator.jvm.imagevector.OutputFormat
 import io.github.composegears.valkyrie.generator.jvm.imagevector.OutputFormat.BackingProperty
 import io.github.composegears.valkyrie.generator.jvm.imagevector.OutputFormat.LazyProperty
+import io.github.composegears.valkyrie.generator.jvm.imagevector.OutputFormat.SingletonValueHolderObject
 import io.github.composegears.valkyrie.ui.foundation.theme.PreviewTheme
 import io.github.composegears.valkyrie.ui.screen.settings.model.SettingsAction
 import io.github.composegears.valkyrie.ui.screen.settings.model.SettingsAction.UpdateOutputFormat
@@ -43,7 +46,10 @@ fun OutputFormatSection(
             overflow = TextOverflow.Ellipsis,
         )
         VerticalSpacer(8.dp)
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Row(
+            Modifier.height(IntrinsicSize.Max),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
             SelectableCard(
                 modifier = Modifier.weight(1f),
                 text = stringResource("settings.export.output.backing"),
@@ -57,6 +63,13 @@ fun OutputFormatSection(
                 highlights = rememberCodeHighlight(lazyPropertyFormat),
                 isSelected = outputFormat == LazyProperty,
                 onSelect = { onAction(UpdateOutputFormat(LazyProperty)) },
+            )
+            SelectableCard(
+                modifier = Modifier.weight(1f),
+                text = stringResource("settings.export.output.singletonHolder"),
+                highlights = rememberCodeHighlight(singletonHolderPropertyFormat),
+                isSelected = outputFormat == SingletonValueHolderObject,
+                onSelect = { onAction(UpdateOutputFormat(SingletonValueHolderObject)) },
             )
         }
     }
@@ -80,6 +93,15 @@ private val backingPropertyFormat = """
 private val lazyPropertyFormat = """
     val ArrowLeft by lazy(LazyThreadSafetyMode.NONE) {
         ImageVector.Builder(...)
+            .build()
+    }
+""".trimIndent()
+
+private val singletonHolderPropertyFormat = """
+    val ArrowLeft: ImageVector get() = HolderArrowLeft.iconValue
+
+    private object HolderArrowLeft {
+        val iconValue: ImageVector = ImageVector.Builder(...)
             .build()
     }
 """.trimIndent()

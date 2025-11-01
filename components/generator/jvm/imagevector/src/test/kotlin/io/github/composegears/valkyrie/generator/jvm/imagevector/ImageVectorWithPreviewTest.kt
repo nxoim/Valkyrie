@@ -36,6 +36,7 @@ class ImageVectorWithPreviewTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.preview.androidx.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.preview.androidx.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.preview.androidx.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -58,6 +59,7 @@ class ImageVectorWithPreviewTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.preview.jetbrains.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.preview.jetbrains.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.preview.jetbrains.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -81,6 +83,7 @@ class ImageVectorWithPreviewTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.pack.preview.androidx.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.pack.preview.androidx.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.pack.preview.androidx.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -104,6 +107,7 @@ class ImageVectorWithPreviewTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.pack.preview.jetbrains.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.pack.preview.jetbrains.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.pack.preview.jetbrains.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -128,6 +132,7 @@ class ImageVectorWithPreviewTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.pack.nested.preview.androidx.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.pack.nested.preview.androidx.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.pack.nested.preview.androidx.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -152,6 +157,7 @@ class ImageVectorWithPreviewTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.pack.nested.preview.jetbrains.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.pack.nested.preview.jetbrains.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.pack.nested.preview.jetbrains.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)

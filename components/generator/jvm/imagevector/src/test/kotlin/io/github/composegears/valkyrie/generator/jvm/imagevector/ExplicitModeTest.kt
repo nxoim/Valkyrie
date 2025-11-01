@@ -35,6 +35,7 @@ class ExplicitModeTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.explicit.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.explicit.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.explicit.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)

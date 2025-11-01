@@ -41,6 +41,7 @@ enum class PreviewAnnotationType(val key: String) {
 enum class OutputFormat(val key: String) {
     BackingProperty(key = "backing_property"),
     LazyProperty(key = "lazy_property"),
+    SingletonValueHolderObject(key = "singleton_value_holder_object"),
     ;
 
     companion object {

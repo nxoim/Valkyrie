@@ -4,9 +4,12 @@ import androidx.compose.desktop.ui.tooling.preview.Preview
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.requiredHeight
+import androidx.compose.foundation.layout.requiredHeightIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.material3.Card
 import androidx.compose.material3.MaterialTheme
@@ -29,7 +32,7 @@ fun SelectableCard(
     onSelect: () -> Unit,
 ) {
     Card(
-        modifier = modifier.requiredHeight(72.dp),
+        modifier = modifier.requiredHeightIn(min = 72.dp),
         onClick = onSelect,
         border = if (isSelected) {
             BorderStroke(
@@ -60,7 +63,7 @@ fun SelectableCard(
 @Composable
 private fun SelectableCardPreview() = PreviewTheme {
     Column(
-        modifier = Modifier.padding(16.dp),
+        modifier = Modifier.padding(16.dp).height(IntrinsicSize.Max),
         verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         SelectableCard(

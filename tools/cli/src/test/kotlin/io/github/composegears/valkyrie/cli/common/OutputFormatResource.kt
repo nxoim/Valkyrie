@@ -3,12 +3,15 @@ package io.github.composegears.valkyrie.cli.common
 import io.github.composegears.valkyrie.generator.jvm.imagevector.OutputFormat
 import io.github.composegears.valkyrie.generator.jvm.imagevector.OutputFormat.BackingProperty
 import io.github.composegears.valkyrie.generator.jvm.imagevector.OutputFormat.LazyProperty
+import io.github.composegears.valkyrie.generator.jvm.imagevector.OutputFormat.SingletonValueHolderObject
 import io.github.composegears.valkyrie.resource.loader.ResourceLoader.getResourceText
 
 fun OutputFormat.toResourceText(
     pathToBackingProperty: String,
     pathToLazyProperty: String,
+    pathToSingletonValueHolderObject: String
 ): String = when (this) {
     BackingProperty -> getResourceText(pathToBackingProperty)
     LazyProperty -> getResourceText(pathToLazyProperty)
+    SingletonValueHolderObject -> getResourceText(pathToSingletonValueHolderObject)
 }

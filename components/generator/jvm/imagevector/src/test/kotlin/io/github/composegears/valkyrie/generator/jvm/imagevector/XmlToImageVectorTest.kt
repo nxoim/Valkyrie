@@ -46,6 +46,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -68,6 +69,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.pack.nested.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.pack.nested.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.pack.nested.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -89,6 +91,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/WithoutPath.pack.kt",
             pathToLazyProperty = "imagevector/kt/lazy/WithoutPath.pack.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/WithoutPath.pack.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -110,6 +113,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/OnlyPath.kt",
             pathToLazyProperty = "imagevector/kt/lazy/OnlyPath.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/OnlyPath.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -131,6 +135,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/FillColorStroke.kt",
             pathToLazyProperty = "imagevector/kt/lazy/FillColorStroke.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/FillColorStroke.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -152,6 +157,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/AllPathParams.kt",
             pathToLazyProperty = "imagevector/kt/lazy/AllPathParams.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/AllPathParams.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -173,6 +179,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/AllGroupParams.kt",
             pathToLazyProperty = "imagevector/kt/lazy/AllGroupParams.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/AllGroupParams.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -194,6 +201,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/SeveralPath.kt",
             pathToLazyProperty = "imagevector/kt/lazy/SeveralPath.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/SeveralPath.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -216,6 +224,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/ComposeColor.kt",
             pathToLazyProperty = "imagevector/kt/lazy/ComposeColor.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/ComposeColor.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -238,6 +247,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/ComposeColor.linear.gradient.kt",
             pathToLazyProperty = "imagevector/kt/lazy/ComposeColor.linear.gradient.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/ComposeColor.linear.gradient.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -260,6 +270,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/ComposeColor.radial.gradient.kt",
             pathToLazyProperty = "imagevector/kt/lazy/ComposeColor.radial.gradient.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/ComposeColor.radial.gradient.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -281,6 +292,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/LinearRadialGradientWithOffset.kt",
             pathToLazyProperty = "imagevector/kt/lazy/LinearRadialGradientWithOffset.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/LinearRadialGradientWithOffset.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -302,6 +314,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/TransparentFillColor.kt",
             pathToLazyProperty = "imagevector/kt/lazy/TransparentFillColor.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/TransparentFillColor.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -323,6 +336,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/IconWithNamedArgs.kt",
             pathToLazyProperty = "imagevector/kt/lazy/IconWithNamedArgs.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/IconWithNamedArgs.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)
@@ -344,6 +358,7 @@ class XmlToImageVectorTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/IconWithShorthandColor.kt",
             pathToLazyProperty = "imagevector/kt/lazy/IconWithShorthandColor.kt",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/IconWithShorthandColor.kt",
         )
         assertThat(parserOutput.iconType).isEqualTo(XML)
         assertThat(output).isEqualTo(expected)

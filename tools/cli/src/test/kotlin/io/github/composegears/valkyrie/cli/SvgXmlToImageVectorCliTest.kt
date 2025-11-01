@@ -85,6 +85,7 @@ class SvgXmlToImageVectorCliTest(
                 val expected = outputFormat.toResourceText(
                     pathToBackingProperty = "imagevector/kt/backing/FullQualified.brush.kt",
                     pathToLazyProperty = "imagevector/kt/lazy/FullQualified.brush.kt",
+                    pathToSingletonValueHolderObject = "imagevector/kt/singleton/FullQualified.brush.kt",
                 )
                 assertThat(it.readText()).isEqualTo(expected)
             }
@@ -484,6 +485,7 @@ class SvgXmlToImageVectorCliTest(
         val expected = outputFormat.toResourceText(
             pathToBackingProperty = "imagevector/kt/backing/$expectedKtName",
             pathToLazyProperty = "imagevector/kt/lazy/$expectedKtName",
+            pathToSingletonValueHolderObject = "imagevector/kt/singleton/$expectedKtName",
         )
 
         val files = tempDir.toFile().listFiles().orEmpty()
@@ -545,6 +547,7 @@ private sealed interface SvgXmlCommand {
                 val format = when (format) {
                     OutputFormat.BackingProperty -> "backing-property"
                     OutputFormat.LazyProperty -> "lazy-property"
+                    OutputFormat.SingletonValueHolderObject -> "singleton-value-holder-object"
                 }
                 return "--output-format=$format"
             }
